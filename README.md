@@ -20,23 +20,24 @@ The pipeline handles unreliable data, separates valid and invalid records, fetch
 ---
 
 ## Project Structure
-automation_pipeline/
+Automation_pipeline/
 │
 ├── data/
-│ ├── messy_input.csv
-│ ├── sources.txt
+│   ├── messy_input.csv        # Messy employee dataset
+│   └── sources.txt            # List of websites to fetch data from
 │
 ├── output/
-│ ├── cleaned_data.csv
-│ ├── unreliable_data.csv
-│ ├── fetched_data.json
-│ ├── final_report.txt
+│   ├── cleaned_data.csv       # Cleaned and valid records
+│   ├── unreliable_data.csv   # Records needing human review
+│   ├── fetched_data.json     # Extracted website information
+│   └── final_report.txt      # Final summarized report
 │
 ├── logs/
-│ └── pipeline.log
+│   └── pipeline.log           # Execution logs and errors
 │
-├── pipeline.py
-└── README.md
+├── pipeline.py                # Main automation pipeline script
+└── README.md                  # Project documentation
+
 ## How to Run
 1. Install dependencies: 
 pip install pandas requests beautifulsoup4
