@@ -1,0 +1,8 @@
+employee_id,first_name,last_name,age,department_region,status,join_date,salary,email,phone,performance_score,remote_work,issues
+EMP1001,Bob,Brown,,Finance-Texas,Active,7/10/2020,65304.66,bob.brown@example.com,-1898471390,Excellent,True,Invalid or missing age
+EMP1002,Alice,Jones,,Admin-Nevada,Pending,12/7/2023,88145.9,alice.jones@example.com,-5596363211,Good,True,Invalid or missing age
+EMP1006,Frank,Jones,,Admin-Nevada,Active,4/3/2020,96288.43,frank.jones@example.com,-4518376063,Good,False,Invalid or missing age
+EMP1009,Charlie,Johnson,,DevOps-New York,Active,8/4/2022,76561.88,charlie.johnson@example.com,-8156985699,Excellent,True,Invalid or missing age
+EMP1011,David,Davis,,DevOps-California,Active,9/4/2023,84946.19,david.davis@example.com,-1238296576,Poor,True,Invalid or missing age
+EMP1013,Grace,Williams,,Finance-California,Active,10/10/2020,85666.84,grace.williams@example.com,-2669300892,Good,False,Invalid or missing age
+EMP1018,Charlie,Garcia,,Cloud Tech-Nevada,Inactive,9/19/2024,94726.46,charlie.garcia@example.com,-2044397358,Excellent,False,Invalid or missing age

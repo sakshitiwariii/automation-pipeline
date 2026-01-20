@@ -1,0 +1,24 @@
+EMPLOYEE AUTOMATION REPORT
+
+Total valid employees: 18
+
+Employee Categories:
+employee_category
+Needs Improvement    6
+Medium Performer     5
+High Performer       5
+Low Performer        2
+
+Online Sources:
+https://www.wikipedia.org -> No title
+https://example.com -> Example Domain
+https://httpbin.org/html -> No title
+https://quotes.toscrape.com -> Quotes to Scrape
+https://books.toscrape.com -> All products | Books to Scrape - Sandbox
+
+
+Automation Limitations:
+- Missing or incorrect employee age
+- Email format validation is rule-based
+- Performance scores rely on predefined categories
+- Human review required for unreliable records
