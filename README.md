@@ -29,6 +29,7 @@ Automation_pipeline/
 
 │   └── sources.txt            # List of websites to fetch data from
 │
+
 ├── output/
 
 │   ├── cleaned_data.csv       # Cleaned and valid records
